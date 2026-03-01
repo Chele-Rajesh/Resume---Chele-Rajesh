@@ -1,0 +1,149 @@
+\documentclass[10pt,a4paper,ragged2e,withhyper]{altacv}
+\geometry{left=1.5cm,right=1.5cm,top=1.3cm,bottom=1.2cm,columnsep=1.2cm} % Adjusted geometry for better alignment
+\usepackage{paracol}
+\usepackage{smartdiagram} % Load smartdiagram package for bubble diagrams
+
+% Set up colors and font settings
+\definecolor{SlateGrey}{HTML}{2E2E2E}
+\definecolor{PastelRed}{HTML}{8F0D0D}
+\colorlet{name}{black}
+\colorlet{tagline}{PastelRed}
+\colorlet{heading}{PastelRed}
+\colorlet{body}{SlateGrey}
+
+% Define custom commands for bubble diagrams
+\newcommand{\Skills}{
+    \smartdiagram[bubble diagram]{
+        \textbf{Skills}, % Center bubble labeled "Key Skills"
+        \textbf{Keys} \\ {Skills}, 
+        \textbf{Software} \\ {Skills}, 
+        \textbf{Modeling} \\ {Skills}, 
+        \textbf{Analysis} \\ {Skills}, 
+        \textbf{Research} \\ {Skills},
+        \textbf{Tools},
+        \textbf{Operating} \\{Skills}
+    }
+    \begin{itemize}
+    \item \textbf{Key Skills:} FEA, IGA, Thermal Analysis, Structural Analysis, and Optimization
+    \item \textbf{Software Skills:} Python, Matlab
+    \item \textbf{Modeling Skills:} AutoCAD, SolidWorks, Creo, Solid Edge, CATIA, and Rhinoceros
+    \item \textbf{Analysis Skills:} ANSYS, Abaqus, MATLAB
+    \item \textbf{Research Skills:} Physical System Modeling, Mathematical Modeling, Numerical Approach, Experimental Techniques, Results and Simulations, Optimization
+    \item \textbf{Tools:} LaTeX, Microsoft Office
+}
+
+\newcommand{\certifications}{
+    \smartdiagram[bubble diagram]{    
+    \textbf{Certifications}, % Center bubble labeled "Certifications"
+        \textbf{AutoCAD}\\\textbf{2020},
+        \textbf{CATIA}\\\textbf{2020},
+        \textbf{SolidWorks}\\\textbf{2021},
+        \textbf{Top Engineers} \\ {Workshop},
+        \textbf{Electrical} \\{Go-Kart} \\ {Vehicle}
+    }
+}
+
+\begin{document}
+
+% Header Section
+\name{Chele Rajesh}
+\tagline{\textcolor{blue}{Junior Research Fellow}}
+\photoR{2.8cm}{PHOTO.jpg}
+\personalinfo{
+  \email{nm2101ed02@rguktn.ac.in}
+  \email{chelerajesh2@gmail.com}
+  \phone{+91-9494491646} \\
+  \location{Hyderabad, Telangana, India}
+  \linkedin{linkedin.com/in/c-rajesh-yadav-590b26255}
+}
+
+\makecvheader
+
+\columnratio{0.45} % Adjusting column ratio to 45% left and 55% right
+\begin{paracol}{2}
+
+% Education Section
+\cvsection{Education}
+\cvevent{M.Tech, Engineering Analysis and Design}{RGUKT, Nuzvid}{2021 -- 2023}{CGPA: 9.6/10}
+\cvevent{B.Tech, Mechanical Engineering}{JNTU Ananthapuramu}{2017 -- 2020}{CGPA: 8.29/10}
+\cvevent{Diploma, Mechanical Engineering}{State Board of Technical Education, AP}{2014 -- 2017}{79.39\%}
+\cvevent{SSC}{Board Of Secondary Education, AP}{2013 -- 2014}{9.3/10}
+% Skills Section
+\cvsection{Skills}
+\begin{center} % Center the key skills bubble diagram
+\Skills
+\end{center}
+
+\vspace*{0cm}
+% Publications Section
+\cvsection{Publications}
+\href{https://link.springer.com/article/10.1007/s40430-024-05230-0}{\textcolor{blue}{Multi-objective Shape Optimization of Fin using IGA and NSGA-II}}.
+ \item {\textbf{Research Paper submitted to}Journal of the Brazilian Society of Mechanical Sciences, Oct 2024}
+ \item {\textbf{Authors:} Mr. Rajesh Chele, Mr. Raja Sekhar Konatham, Mr. Hari Kumar Voruganti, \& Mr. Sachin Singh Gautam}
+
+% Certifications Bubble Diagram
+\cvsection{Certifications}
+\begin{center} % Center the certifications bubble diagram
+\certifications
+\end{center}
+
+% Right Side Content
+\switchcolumn
+
+% Experience Section
+\cvsection{Experience}
+
+\cvevent{\textcolor{blue}{Junior Research Fellow (JRF) - Terminal Ballistics}}{}{July 2024 -- Present}{IIT Hyderabad}
+\begin{itemize}
+    \item Developed numerical models for impact analysis, focusing on comparisons with experimental data for terminal ballistic applications.
+    \item Conducted in-depth analysis of stress-strain responses and wave propagation within materials under high-velocity impacts.
+    \item Enhanced predictive accuracy for material behavior under ballistic conditions, contributing to advancements in defense research.
+\end{itemize}
+
+\divider
+\cvevent{\textcolor{blue}{Mechanical Engineering-II (R\&D Trainee)}}{}{Feb 2024 -- July 2024}{GRK Medical Pvt Ltd}
+\begin{itemize}
+    \item Led R\&D in RF ablation catheter design, conducting mechanical and thermal analyses to ensure product performance and durability.
+    \item Designed and developed prototypes, focusing on thermal reliability and structural integrity.
+    \item Collaborated cross-functionally to achieve a 15\% reduction in production costs through optimized design.
+\end{itemize}
+
+% Key Projects Section
+\cvsection{Key Projects}
+
+\cvevent{\textcolor{blue}{A One Dimensional Shape Optimisation of Conical Fin in IGA using GA}}{}{Nov 2022 -- Nov 2023}{M.Tech,RGUKT}
+\begin{itemize}
+    \item Fins significantly improve heat distribution from the base heat source. This study optimizes one-dimensional heat transfer in a conical fin using an IGA framework and genetic algorithm to maximize heat transfer rate and fin efficiency.
+    \item \textbf{Keywords:} Isogeometric analysis, 1D Heat transfer, NURBS, Fin heat transfer rate, Fin Efficiency, Genetic algorithm, Fins and Optimization.
+\end{itemize}
+\divider
+\cvevent{\textcolor{blue}{Design and Fabrication of Pneumatic Ramming Machine}}{}{Nov 2019 -- May 2020}{B.Tech, SVPCET}
+\begin{itemize}
+    \item Sand casting is a relatively cheap and versatile metal forming process that can be used to create castings of any size and shape. However, the ramming of molding sand can be uneven, leading to defects in castings. The use of a pneumatic rammer can help ensure even ramming of molding sand, thereby reducing the risk of defects.
+    \item \textbf{Keywords:} Pneumatic cylinder, Rammer, Solenoid Valve, Control Timing Unit, Flow Control Valve, \\ Polyurethane Tube, and MS Frame.
+\end{itemize}
+
+
+% Hobbies Section
+\cvsection{Hobbies}
+\cvitem{}{Farming, Driving, Playing Sports (Handball, Volleyball)}
+
+ \vspace{0.5cm}
+\cvsection{Referees}
+
+% \cvref{name}{email}{mailing address}
+\cvref{Mr. Rajasekhar K}{Assistant Professor, IIIT - Nuzvid}{rajesh327@gmail.com}
+{RGUKT - Nuzvid, Vijayawada, Andhra Pradesh, India.}
+
+\divider
+
+\cvref{Mr. Prasad Itraju}{Deputy Engineer}{nm2104te08@rguktn.ac.in}
+{SATRA services and Solutions Pvt Ltd,\\  Madhapur, Hyderabad Telangana, India.}
+ 
+ \vspace{0.5cm}
+% Declaration Section
+\cvsection{Declaration}
+\cvitem{\textcolor{blue}{Chele Rajesh}}{ hereby declare that all the information provided above is true to the best of my knowledge and belief.}
+
+\end{paracol}
+\end{document}
